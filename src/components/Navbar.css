@@ -1,0 +1,17 @@
+.navbar {
+    display: flex;
+    gap: 20px;
+    padding: 15px;
+    background: #e91e63;
+    box-shadow: 0 4px 6px rgba(0,0,0,0.1);
+}
+
+.navbar a {
+    color: white;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+.navbar a:hover {
+    color: #ffe4ec;
+}

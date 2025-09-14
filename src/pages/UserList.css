@@ -1,0 +1,17 @@
+.users-page {
+    padding: 20px;
+    background: #fff0f5;
+    min-height: 100vh;
+}
+
+.users-page h1 {
+    text-align: center;
+    color: #e91e63;
+    margin-bottom: 20px;
+}
+
+.users-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(250px, 1fr));
+    gap: 20px;
+}
